@@ -8,6 +8,7 @@ The TextGrid must have an Interval Tier with the speech segments. Intervals with
 - Praat 7.0.01 or higher.
 - Each sound file needs a TextGrid with the same name (e.g., speech01.wav and speech01.TextGrid). Files without a TextGrid are skipped and listed in the Info window at the end.)
 - Sound files and TextGrids must be in the same folder as this script.
+- TextGrid must have at least one Interval Tier with two boundaries and labeled. 
   
 ##  Analysis:
 For each labeled interval, f0 is estimated with the filtered autocorrelation method, octave jumps are removed and, optionally, the contour is smoothed.
