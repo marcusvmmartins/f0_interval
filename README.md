@@ -26,8 +26,11 @@ Values that could not be computed are written as NA.
 ##  Output
 A .csv file (name set in Output_File) saved in the same folder as the script, with one row per labeled interval.
 
-###  Version: v02, dec26
-Author: Marcus Martins -- marcusmartins at usp.br
+###  Version: v.2.0, Dec 26 - Cumulative windowing F0 extraction
+ - changes in how f0 is measured: cv and qcd are computed in Hz
+ - implementation of three procedures: extractPitch, pitchParameters and meanVelPitch
 
+
+### References
 Lindh, J., & Eriksson, A. (2007). Robustness of long time measures of fundamental frequency. Interspeech 2007, 2025–2028. ISCA. https://doi.org/10.21437/Interspeech.2007-166
 
