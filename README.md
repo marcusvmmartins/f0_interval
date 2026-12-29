@@ -18,7 +18,7 @@ The same measures are computed on three stretches:
 - Boundary windows are only analysed if the interval is longer than twice the Boundary_Window (defined by the user). Stretches shorter than the minimum duration required for the  f0 floor are not analysed. The minimum duration is defined by 3/f0_minimun
 
 ##  Measures (per stretch):
-mean, sd, cv, median, q1, q3, iqr, qcd, min, max, range and baseline of f0 (mean - 1.43 * sd); mean velocity and mean absolute velocity (st/s); and the  proportion of voiced frames (%).
+mean, sd, cv, median, q1, q3, iqr, qcd, min, max, range and baseline of f0 (mean - 1.43 * sd) (Lindh; Eriksson, 2007); mean velocity and mean absolute velocity (st/s); and the  proportion of voiced frames (%).
 Measures are given in the unit chosen in Measure_Unit (Hertz or semitones re 100 Hz), except cv and qcd, which are always computed from Hz values, and velocities, which are always in semitones per second.
 Values that could not be computed are written as NA.
 
@@ -28,3 +28,6 @@ A .csv file (name set in Output_File) saved in the same folder as the script, wi
 
 ###  Version: v02, dec26
 Author: Marcus Martins -- marcusmartins at usp.br
+
+Lindh, J., & Eriksson, A. (2007). Robustness of long time measures of fundamental frequency. Interspeech 2007, 2025–2028. ISCA. https://doi.org/10.21437/Interspeech.2007-166
+
