@@ -25,3 +25,6 @@ Values that could not be computed are written as NA.
 
 ##  Output
 A .csv file (name set in Output_File) saved in the same folder as the script, with one row per labeled interval.
+
+###  Version: v02, dec26
+Author: Marcus Martins -- marcusmartins at usp.br
